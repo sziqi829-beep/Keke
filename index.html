@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5ead6" />
+    <title>生日快乐！</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <main class="page-shell">
+      <header class="masthead" aria-label="生日贺卡标题">
+        <span class="masthead__issue">NO. 07 · FOR YOU</span>
+        <span class="masthead__line"></span>
+        <span class="masthead__date" id="today">A VERY SPECIAL DAY</span>
+      </header>
+
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="eyebrow">A LITTLE NOTE TO SAY</p>
+          <h1>
+            <span>HAPPY</span>
+            <span class="hero__birthday">BIRTHDAY</span>
+          </h1>
+          <p class="hero__sub">祝你生日快乐，<br />也祝你永远有热爱生活的勇气。</p>
+
+          <button class="open-button" id="openCard" type="button" aria-controls="birthdayCard">
+            <span class="open-button__text">拆开这份祝福</span>
+            <span class="open-button__arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <span class="scribble scribble--one">MAKE</span>
+          <span class="scribble scribble--two">A WISH!</span>
+          <div class="spark spark--one">✦</div>
+          <div class="spark spark--two">✦</div>
+          <div class="spark spark--three">✦</div>
+          <div class="cake">
+            <div class="candles">
+              <div class="candle candle--one"><i></i></div>
+              <div class="candle candle--two"><i></i></div>
+              <div class="candle candle--three"><i></i></div>
+            </div>
+            <div class="cake__icing"><span></span><span></span><span></span></div>
+            <div class="cake__body">
+              <div class="cake__message">TODAY<br />IS YOURS</div>
+            </div>
+            <div class="cake__plate"></div>
+          </div>
+          <span class="hero__stamp">ONE OF<br />A KIND</span>
+        </div>
+      </section>
+
+      <section class="card" id="birthdayCard" aria-hidden="true">
+        <button class="card__close" id="closeCard" type="button" aria-label="合上贺卡">×</button>
+        <div class="card__paper">
+          <div class="card__topline">
+            <span>JUST FOR YOU</span>
+            <span>♥</span>
+          </div>
+          <div class="card__content">
+            <p class="card__hello">亲爱的你：</p>
+            <p class="card__wish">
+              愿新的一岁，<br />
+              有数不尽的好天气，<br />
+              有恰到好处的幸运，<br />
+              还有一直做自己的底气。
+            </p>
+            <p class="card__ending">去吹蜡烛吧，今天所有愿望都算数。</p>
+            <div class="card__signature">
+              <span>生日快乐</span>
+              <strong>TO YOU!</strong>
+            </div>
+          </div>
+          <div class="card__footer">
+            <span>WITH LOTS OF LOVE</span>
+            <button id="celebrateAgain" type="button">再放一次彩纸 ✦</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="grain" aria-hidden="true"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
